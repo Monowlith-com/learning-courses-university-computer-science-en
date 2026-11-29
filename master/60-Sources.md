@@ -2,9 +2,9 @@
 document_id: university_computer_science_en:sources
 series_id: university_computer_science_en:_index
 series_part: 91
-document_version: 0.1.6
+document_version: 0.1.7
 created: '2026-11-19'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Sources
 author: Stephan Kühn
 document_type: Supporting material
@@ -34,7 +34,7 @@ The lessons and navigation work offline. The external links listed here require 
 **Legacy inventory:** **385 distinct URLs** in **50 lessons** containing external web references.
 
 1.  [M1-L1 – What is computer science?](30-M01-L01.md)
-    - [ACM/IEEE-CS/AAAI, CS2023 – Knowledge Areas](https://csed.acm.org/knowledge-areas/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · curricular context · Last accessed: 2026-11-22
+    - [ACM/IEEE-CS/AAAI, CS2023 – Knowledge Areas](https://csed.acm.org/knowledge-areas/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · curricular context · Last accessed: 2026-11-22 · [Introduction](10-Introduction.md)
     - [**ACM/IEEE-CS/AAAI, CS2023 – Overview:**](https://csed.acm.org/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematic relevance to lesson: S5: The four traditional perspectives of computer science · Last accessed: 2026-11-22
 2.  [M1-L2 – How computers really work](30-M01-L02.md)
     - [Arm Developer – Introducing the Arm architecture](https://developer.arm.com/-/media/Arm%20Developer%20Community/PDF/Learn%20the%20Architecture/Introducing%20the%20Arm%20architecture.pdf?revision=0b6b67ea-edd7-4975-b23c-d4904ac0cb35){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · instruction set, registers, software/hardware contract · Last accessed: 2026-11-22
@@ -306,7 +306,7 @@ The lessons and navigation work offline. The external links listed here require 
     - [Hugging Face TRL, “SFT Trainer”](https://huggingface.co/docs/trl/en/sft_trainer){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · formats for instruction/response data, learning from assistant outputs, PEFT support · Last accessed: 2026-11-22
     - [Hugging Face TRL, “DPO Trainer”](https://huggingface.co/docs/trl/dpo_trainer){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · DPO using preferred and rejected response pairs; reference model and training · Last accessed: 2026-11-22
     - [Mitchell et al. (2019), “Model Cards for Model Reporting”](https://research.google/pubs/model-cards-for-model-reporting/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · transparent documentation of intended use, quality and limitations · Last accessed: 2026-11-22
-    - [US National Institute of Standards and Technology (NIST, 2024), “Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile”](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · risk management and systematic evaluation of generative AI · Last accessed: 2026-11-22
+    - [US National Institute of Standards and Technology (NIST, 2024), “Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile”](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · risk management and systematic evaluation of generative AI · Last accessed: 2026-11-22 · [Introduction](10-Introduction.md)
     - [OpenAI, “Aligning language models to follow instructions” (2022)](https://openai.com/index/instruction-following/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · historical context for instruction-following and limitations of InstructGPT · Last accessed: 2026-11-22
 30. [M6-L4 – AI with knowledge, tools and agents](30-M06-L04.md)
     - [Microsoft Learn, 'Retrieval augmented generation (RAG) and indexes in Microsoft Foundry'](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Retrieve/Augment/Generate, types of index, grounding and sources · Last accessed: 2026-11-22
@@ -455,7 +455,7 @@ The lessons and navigation work offline. The external links listed here require 
     - [Cornell University, CS 2110 – Loop Invariants (2022)](https://www.cs.cornell.edu/courses/cs2110/2022fa/lectures/loopinv/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Detailed proof framework for binary search with an invariant and a termination argument · Last accessed: 2026-11-22
     - [**Clay Mathematics Institute – P versus NP:** The status of the problem is still listed as *Unsolved*; the question remains open.](https://www.claymath.org/millennium/p-vs-np/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematic relevance to lesson: S12: P, NP, NP-completeness and NP-hardness · Last accessed: 2026-11-22
     - [MIT OpenCourseWare, 6.006 – Introduction to Algorithms, Syllabus](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/syllabus/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Distinction between algorithm description, correctness argument and time/space analysis · Last accessed: 2026-11-22
-    - [Stanford Encyclopedia of Philosophy – The Church-Turing Thesis](https://plato.stanford.edu/entries/church-turing/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Effective computation and the Church-Turing thesis · Last accessed: 2026-11-22
+    - [Stanford Encyclopedia of Philosophy – The Church-Turing Thesis](https://plato.stanford.edu/entries/church-turing/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Effective computation and the Church-Turing thesis · Last accessed: 2026-11-22 · [Introduction](10-Introduction.md)
     - [Stanford Encyclopedia of Philosophy – Entscheidungsproblem](https://plato.stanford.edu/entries/church-turing/decision-problem.html){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Limits of algorithmic decidability (overview/metadata page accessed) · Last accessed: 2026-11-22
     - [Leslie Lamport – Safety, Liveness, and Fairness (2019)](https://lamport.azurewebsites.net/tla/safety-liveness.pdf){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Mathematical distinction between safety and liveness properties · Last accessed: 2026-11-22
     - [Leslie Lamport – PlusCal Tutorial](https://lamport.azurewebsites.net/tla/tutorial/intro.html){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Translation of PlusCal into TLA+ · Last accessed: 2026-11-22
@@ -579,6 +579,7 @@ These references supplement the historical inventory. Existing entries have been
 - [Introduction to Probability – Conditioning and Independence](https://www.probabilitycourse.com/chapter5/5_1_3_conditioning_independence.php) · M16-L3: conditional distributions; independence; total probability and expectation (Review scope: Text) · Last accessed: 2026-11-24 · Content verified: 2026-11-24 · [M16-L3](30-M16-L03.md#S7)
 - [Scratchapixel – Rasterization: a Practical Implementation](https://www.scratchapixel.com/lessons/3d-basic-rendering/rasterization-practical-implementation/rasterization-practical-implementation.html) · M19-L1: Implementation notes; perspective-correct interpolation; depth test (Review scope: Text) · Last accessed: 2026-11-24 · Content verified: 2026-11-24 · [M19-L1](30-M19-L01.md#S7)
 - [SPEC CPU 2017 – Run and Reporting Rules](https://www.spec.org/cpu2017/docs/runrules.html) · M20-L1: §1.2.1–1.3.1 (Review scope: Text) · Last accessed: 2026-11-24 · Content verified: 2026-11-24 · [M20-L1](30-M20-L01.md#S7)
+- [Computer History Museum – Timeline of Computer History: Computers](https://www.computerhistory.org/timeline/computers/) · Entries for 1941, 1945, 1948 and 1949: development of programmable and stored-program computers · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
 
 ## Additional existing references {#S2}
 
