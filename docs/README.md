@@ -32,7 +32,7 @@ This course contains 78 lessons in 20 modules. Study in sequence or use the mate
 | Field | Meaning |
 |---|---|
 | `document_id` | Unique document identifier across courses |
-| `series_id` | ID of the first course document |
+| `series_id` | ID of the series anchor (numbered structure: course overview) |
 | `series_part` | Consecutive position starting at 1 |
 | `document_version` | Document version |
 | `language`, `study_level` | Language and education level |
@@ -47,7 +47,7 @@ This course contains 78 lessons in 20 modules. Study in sequence or use the mate
 - `data/` – JavaScript data for the reader
 - `media/img/` – course images
 - `docs/` – public documentation
-- `master/` – Markdown lessons, appendices and companion pages
+- `master/` – numbered Markdown documents in reading order: introduction, overview, lessons, study path and sources
 
 </details>
 
