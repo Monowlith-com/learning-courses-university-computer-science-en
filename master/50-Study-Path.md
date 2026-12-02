@@ -200,3 +200,7 @@ The following lessons supplement the existing study routes. Follow the levels an
 - [M20-L1 – Reproducible computer science project and research report](30-M20-L01.md) — Bachelor’s/Master’s; Project
 - [M20-L2 – Interdisciplinary computer science project: models, data and responsibility](30-M20-L02.md) — Master’s; Elective specialization
 
+## Sources {#S14}
+
+- [KIT – Bachelor's programme in computer science 2026, basic practical course in agentic software engineering](https://www.informatik.kit.edu/downloads/stud/82-079-H-2026_v1_2026-10-12_de.html) · Context: Evidence base · Last accessed: 2026-11-22
+- [University of Bonn – Module handbook Master Computer Science (winter semester 2025)](https://www.informatik.uni-bonn.de/de/studium/pruefungsamt/dokumente/modulhandbuch-master-computer-science-wise2025.pdf) · Context: Evidence base · Last accessed: 2026-11-22
