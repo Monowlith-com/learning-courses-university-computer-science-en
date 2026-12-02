@@ -1,8 +1,9 @@
+<p align="right"><a href="../README.md">EN</a> · <a href="../README_de.md">DE</a></p>
+
 # University · Computer Science
 
 Structured learning course in English.
 
-![status](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)
 ![type](https://img.shields.io/badge/type-learning%20course-blue?style=flat-square)
 ![category](https://img.shields.io/badge/category-education-blue?style=flat-square)
 ![language](https://img.shields.io/badge/language-EN-blue?style=flat-square)
@@ -50,6 +51,22 @@ This course contains 78 lessons in 20 modules. Study in sequence or use the mate
 - `master/` – numbered Markdown documents in reading order: introduction, overview, lessons, study path and sources
 
 </details>
+
+## Offline use
+
+1. Download the [reader repository learning-courses](https://github.com/Monowlith-com/learning-courses) and the desired course repositories: **Code → Download ZIP**.
+2. Extract all ZIPs into one parent folder, with the repository folders **side by side**. Remove the `-main` suffix from extracted folder names; use exact repository names.
+3. Open `learning-courses/index.html` in a browser. No server or installation is required.
+
+```text
+Learning/
+├── learning-courses/
+├── learning-courses-university-art-history-de/
+├── learning-courses-university-art-history-en/
+└── learning-courses-school-geography-de/
+```
+
+The reader checks local course metadata separately for German and English. Installed courses open locally. If only one language version is installed, it is preferred and named in the status. Courses with no local version are marked and link to the online course. Reload the overview after adding courses. For classrooms, copy the complete prepared Learning folder to student devices and test the selected courses without internet. Notes and reading progress stay in the individual browser. External sources may require internet.
 
 ## License
 
